@@ -18,7 +18,7 @@ Right now, I’m mastering the **MongoDB ecosystem** (12x Certified!) and explor
 - **Data Stories:** How to turn a messy CSV into a clear, actionable solution.
 - **Cyber Security:** Keeping our digital (and physical) worlds safe.
 
-###⚡ Fun facts
+### Fun facts
 -  When I'm not debugging, I’m editing videos. I love the "flow state" that comes with visual storytelling.
 -  I’m a big fan of strategy games—it’s where I practice my analytical thinking when the laptop is closed.
 -  I was recognized as a **Youth Climate Innovator** by TERI, so I’m always down to talk about #TechForGood.
